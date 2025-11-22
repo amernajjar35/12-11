@@ -1,0 +1,30 @@
+{
+  "name": "elegant-gym",
+  "version": "1.0.0",
+  "description": "Elegant Gym - Windows app to track gym memberships",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "build": {
+    "appId": "com.elegant.gym",
+    "productName": "Elegant Gym",
+    "files": [
+      "**/*"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    }
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^26.0.0",
+    "electron-builder": "^24.0.0"
+  },
+  "dependencies": {}
+}
